@@ -1,0 +1,228 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap'); */
+
+
+.even-columns {
+    display: grid;
+    gap: 1rem;
+}
+
+@media (min-width: 50em) {
+    .even-columns {
+        grid-auto-flow: column;
+        grid-auto-columns: 1fr;
+    }
+}
+
+:where(.flow :not(:first-child)){
+    margin-top: var(--flow-spacer, 1em);
+}
+
+/* Calculator header */
+
+.calculator {
+    min-width: 400px;
+}
+
+.calculator-header > div {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.calculator-header > div p {
+    text-align: center;
+    margin: 15px 0 20px 0;
+}
+
+.calculator-header h3 {
+    font-size: var(--font-size-600);
+    color: var(--neutral-color-900);
+    font-weight: var(--font-weight-bold);
+}
+
+/* Calculator content */
+
+.calculator-wrapper {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    padding: 20px;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform .5s;
+}
+
+.calculator-wrapper:hover,
+.calculator-wrapper:focus-within {
+    transform: translateY(-10px);
+}
+
+.calculator-wrapper:active {
+    box-shadow: 0 1px 25px .75px rgba(50, 50, 50, .5);
+}
+
+.calculator-wrapper h2 {
+    font-size: var(--font-size-700);
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-color-400);
+}
+
+.calculator-wrapper img {
+    height: 35%;
+}
+
+.calculator-wrapper h3 {
+    font-size: var(--font-size-400);
+    font-weight: var(--font-weight-bold);
+}
+
+.calculator-wrapper p {
+    font-size: var(--font-size-300);
+}
+
+
+/* calculator grid */
+
+.calculator-divs {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 30px;
+    padding-inline: 10%;
+}
+
+#meanbox {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+#variancebox {
+    grid-column-start: 3;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+#svbox {
+    grid-column-start: 5;
+    grid-column-end: 7;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+#z-scorebox {
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+
+#areabox {
+    grid-column-start: 4;
+    grid-column-end: 6;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+
+/* Responsive */
+
+@media (max-width: 930px) {
+
+    .calculator-wrapper h2{
+        font-size: 4rem;
+    }
+
+    .calculator-divs {
+        display: grid;  
+        grid-template-columns: repeat(6, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+    #meanbox {
+        grid-column-start: 1;
+        grid-column-end: 4;
+        grid-row-start: 1;
+        grid-row-end: 2;
+    }
+
+    #variancebox {
+        grid-column-start: 4;
+        grid-column-end: 7;
+        grid-row-start: 1;
+        grid-row-end: 2;
+    }
+
+    #svbox {
+        grid-column-start: 1;
+        grid-column-end: 4;
+        grid-row-start: 2;
+        grid-row-end: 3;
+    }
+
+    #z-scorebox {
+        grid-column-start: 4;
+        grid-column-end: 7;
+        grid-row-start: 2;
+        grid-row-end: 3;
+    }
+    
+    #areabox {
+        grid-column-start: 2;
+        grid-column-end: 6;
+        grid-row-start: 3;
+        grid-row-end: 4;
+    }
+}
+
+@media (max-width: 600px) {
+    .calculator-divs {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 1fr);
+    }
+
+    #meanbox {
+        grid-column-start: 1;
+        grid-column-end: 7;
+        grid-row-start: 1;
+        grid-row-end: 2;
+    }
+
+    #variancebox {
+        grid-column-start: 1;
+        grid-column-end: 7;
+        grid-row-start: 2;
+        grid-row-end: 3;
+    }
+
+    #svbox {
+        grid-column-start: 1;
+        grid-column-end: 7;
+        grid-row-start: 3;
+        grid-row-end: 4;
+    }
+
+    #z-scorebox {
+        grid-column-start: 1;
+        grid-column-end: 7;
+        grid-row-start: 4;
+        grid-row-end: 5;
+    }
+
+    #areabox {
+        grid-column-start: 1;
+        grid-column-end: 7;
+        grid-row-start: 5;
+        grid-row-end: 6;
+    }
+
+    
+}

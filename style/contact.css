@@ -1,0 +1,249 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap'); */
+
+/* header */
+
+.header {
+    min-width: 400px;
+    background: rgba(107, 212, 206, 1);
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+}
+
+.header h2 {
+        text-shadow:2px 2px rgba(50, 50, 50, .75);
+        line-height: 1.2em;
+        color: var(--neutral-color-100);
+        font-size: var(--font-size-600);
+}
+
+/* Contact */
+.contact {
+    min-width: 400px;
+}
+
+/* Main Form */
+.main-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.main-form form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(5, 1fr) 150px 40px;
+    column-gap: 20px;
+    row-gap: 10px;
+    width: 90%;
+    margin-left: 20px;
+}
+
+form label {
+    display: flex;
+    font-size: var(--font-size-400);
+    font-weight: var(--font-weight-bold);
+    align-items: center;
+}
+
+form input,
+form textarea {
+    border-radius: 10px;
+    border: none;
+    padding-block: 10px;
+    padding-left: 6px;
+}
+
+form input {
+    width: 100%;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+#fullname {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    margin: 0;
+}
+
+#firstname {
+    grid-column-start: 1;
+    grid-column-end: 2;
+}
+
+#lastname {
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+
+#foremail {
+    grid-column-start: 1;
+    grid-column-end: 2;
+}
+
+#email {
+    grid-column-start: 1;
+    grid-column-end: 2;
+}
+
+#forphone {
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+
+#phone {
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+
+#formessage {
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+#message {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    min-width: 50%;
+    max-height: 100%;
+    min-height: 70%;
+    max-width: 400px;
+}
+
+#btn {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    margin-top: 5px;
+    width: 180px;
+    cursor: pointer;
+    text-decoration: none;
+    border: 0;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-button);
+    color: var(--neutral-color-100);
+    background-color: var(--primary-accent-400);
+    text-shadow: 1px 1px var(--text-shadow-color);
+    box-shadow: 0 1.25em 1em -2em var(--primary-accent-400);
+}
+
+/* Contact Details */
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.details {
+    display: grid;
+    gap: 20px;
+    margin-left: 20px;
+}
+
+.details > p,
+.details > a {
+    font-size: 1.10rem;
+    color: var(--neutral-color-500);
+    display: flex;
+    font-weight: var(--font-weight-bold);
+}
+
+.details img {
+    height: 25px;
+    padding-right: 10px;
+    filter: invert(14%) sepia(5%) saturate(7%) hue-rotate(331deg) brightness(98%) contrast(84%);
+}
+
+
+
+@media(max-width: 50em) {
+    .even-columns {
+        gap: 50px;
+    }
+
+    .contact-details {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+} 
+
+@media (max-width: 500px) {
+    .main-form form {
+        display: grid;
+        /* grid-template-columns: repeat(2, 1fr); */
+        grid-template-rows: repeat(8, 1fr) 150px 40px;
+        column-gap: 20px;
+        row-gap: 10px;
+        width: 90%;
+        margin-left: 20px;
+    }
+
+    #fullname {
+        grid-row-start: 1;
+        grid-row-end: 2;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    
+    #firstname {
+        grid-row-start: 2;
+        grid-row-end: 3;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    
+    #lastname {
+        grid-row-start: 3;
+        grid-row-end: 4;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    
+    #foremail {
+        grid-row-start: 4;
+        grid-row-end: 5;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    
+    #email {
+        grid-row-start: 5;
+        grid-row-end: 6;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    
+    #forphone {
+        grid-row-start: 6;
+        grid-row-end: 7;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    
+    #phone {
+        grid-row-start: 7;
+        grid-row-end: 8;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    
+    #formessage {
+        grid-row-start: 8;
+        grid-row-end: 9;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    
+    #message {
+        grid-column-start: 1;
+        grid-column-end: 3;
+        resize: none;
+    }
+}
